@@ -1,5 +1,5 @@
 ﻿# 🛒 TechMart DB (`db_techmart`) — Homologação Técnica em Banco de Dados
-# Maria_Eduarda_Pereira__TechMart
+
 
 Projeto completo de modelagem, implantação, inteligência de negócios, automação e segurança do banco de dados relacional **TechMart (`db_techmart`)**, desenvolvido em **MySQL 8.0**.
 
